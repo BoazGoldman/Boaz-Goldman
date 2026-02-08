@@ -5,7 +5,7 @@ I am a developer focused on building scalable full-stack applications and explor
 
 - 🎓 **Affiliation**: Ben-Gurion University (BGU) - Software Engineering
 - 🛠️ **Volunteer Work**: Full-Stack Developer at **FOA**, working with C# and React/TypeScript.
-- 🚀 **Interests**: Algorithmic trading bots, high-performance systems, and discrete mathematics.
+
 
 ## Core Stack 💻
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
